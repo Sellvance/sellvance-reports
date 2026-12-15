@@ -1,0 +1,13 @@
+from,to,companies,share_of_companies_read_both_dates
+absent,monitor,18617,0.00894
+monitor,quarantine,1395,0.00067
+absent,quarantine,1234,0.00059
+absent,reject,992,0.00048
+monitor,absent,852,0.00041
+monitor,reject,477,0.00023
+quarantine,monitor,383,0.00018
+quarantine,reject,313,0.00015
+reject,monitor,229,0.00011
+quarantine,absent,115,6e-05
+reject,absent,95,5e-05
+reject,quarantine,78,4e-05

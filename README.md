@@ -8,7 +8,7 @@ The same reports, with charts, live at https://sellvance.com/reports/.
 
 | Rubric | Cadence | Latest issue |
 | --- | --- | --- |
-| State of SMB Email | Quarterly: Jan, Apr, Jul, Oct | Q4 2026, out 15 December 2026 |
+| State of SMB Email | Quarterly: Jan, Apr, Jul, Oct | [Q4 2026](state-of-smb-email/2026-q4/report.md), 15 December 2026 |
 | SMB Website Stack | Quarterly: Feb, May, Aug, Nov | first issue February 2027 |
 | New Company Pulse | Monthly | first issue January 2027 |
 | Who AI recommends for outbound | Quarterly: Mar, Jun, Sep, Dec | first issue March 2027 |
