@@ -4,6 +4,8 @@
 
 Published 15 December 2026, data as of 1 December 2026. With charts: https://sellvance.com/reports/state-of-smb-email/2026-q4/ . Data: [`data/`](data/), method: [METHODOLOGY.md](METHODOLOGY.md).
 
+The report in 6 minutes, on video: https://www.youtube.com/watch?v=Nv3Ta3pmQhM
+
 | | |
 | --- | ---: |
 | Businesses with a mail server that publish no DMARC record | 44% |
